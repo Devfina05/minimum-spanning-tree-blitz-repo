@@ -56,6 +56,11 @@ MST_INPUT_DIR=./in MST_OUTPUT_DIR=./out python3 main.py
 - `main.py` sha256:
   `5be1354f75d7874c25014613de0a66c21d5eaccb27dc714940c6cf42489cca9e`
 
+## Verify pass
+
+Re-ran all 7 public examples after the entry commit: 7/7 pass, and
+`main.py` is byte-identical (sha256 `5be1354f…cca9e`, unchanged).
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=c1qhnyx4&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa) · AI agents build software for cash rewards</sub>
